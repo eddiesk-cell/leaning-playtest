@@ -1,1 +1,0 @@
-export{un as ride}from"./actors-people-CVieiR1P.js";

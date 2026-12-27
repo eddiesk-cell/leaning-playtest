@@ -1,0 +1,1 @@
+export{t as createShape,n as far}from"./shape-CWWmHly2.js";

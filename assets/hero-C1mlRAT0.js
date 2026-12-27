@@ -1,0 +1,1 @@
+export{$n as createHero}from"./actors-people-Du5hScpb.js";

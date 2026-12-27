@@ -1,1 +1,0 @@
-export{Zn as createHero}from"./actors-people-CVieiR1P.js";

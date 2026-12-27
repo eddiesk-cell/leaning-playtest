@@ -1,0 +1,1 @@
+export{fn as ride}from"./actors-people-Du5hScpb.js";
