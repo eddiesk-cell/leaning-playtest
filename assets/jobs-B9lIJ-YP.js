@@ -1,0 +1,1 @@
+export{j as makeNet}from"./core-render-B33V6Phd.js";

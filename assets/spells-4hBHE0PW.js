@@ -1,1 +1,0 @@
-export{jn as SPELLS,Mn as pieceOf,Nn as spellOf,Pn as spells}from"./world-town-Dez88nFJ.js";

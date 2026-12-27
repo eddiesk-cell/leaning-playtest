@@ -1,1 +1,0 @@
-export{cn as ride}from"./actors-people-CWQWy6BO.js";

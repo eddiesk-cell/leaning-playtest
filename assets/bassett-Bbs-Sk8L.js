@@ -1,0 +1,1 @@
+var e={out:[0,11880,2.38,`1agb64o`],whatif:[11880,19560,1.54,`19gatxt`],louder:[19560,26640,1.42,`auouys`],mouth:[26640,48600,4.39,`130ldnn`],right:[48600,54600,1.2,`1x3qatc`],good:[54600,67440,2.57,`1fu525c`],again:[67440,80400,2.59,`lm6sfr`],lovely:[80400,92520,2.42,`c3bswr`],sorry:[92520,101040,1.7,`p7k63i`]};export{e as default};

@@ -1,1 +1,0 @@
-export{Yn as createHero}from"./actors-people-CWQWy6BO.js";

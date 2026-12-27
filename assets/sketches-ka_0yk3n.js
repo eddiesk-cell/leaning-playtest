@@ -1,1 +1,0 @@
-export{Z as sketchOf}from"./sim-ui-CcQmajso.js";

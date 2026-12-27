@@ -1,1 +1,0 @@
-export{i as bed,a as clothes,o as journey,s as mending,l as practice,u as satchel,d as supper}from"./sim-ui-CcQmajso.js";

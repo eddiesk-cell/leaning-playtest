@@ -1,1 +1,0 @@
-export{J as memoriesPage}from"./sim-ui-CcQmajso.js";

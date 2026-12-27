@@ -1,1 +1,0 @@
-export{t as pick}from"./sim-ui-CcQmajso.js";
