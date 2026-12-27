@@ -1,1 +1,0 @@
-export{S as settings}from"./sim-ui-DthB0k0C.js";

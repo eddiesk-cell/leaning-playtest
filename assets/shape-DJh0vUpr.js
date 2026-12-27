@@ -1,0 +1,1 @@
+export{t as createShape,n as far}from"./shape-C3sysS35.js";

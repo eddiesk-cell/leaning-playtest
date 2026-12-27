@@ -1,1 +1,0 @@
-export{w as BEASTS,T as KINDS,E as den}from"./actors-people-Cax8lHES.js";
