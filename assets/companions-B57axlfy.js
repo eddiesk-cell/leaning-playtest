@@ -1,0 +1,1 @@
+export{x as createCompanions}from"./actors-people-CWQWy6BO.js";

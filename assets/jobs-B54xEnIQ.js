@@ -1,0 +1,1 @@
+export{k as makeNet}from"./core-render-BMA3P-I_.js";

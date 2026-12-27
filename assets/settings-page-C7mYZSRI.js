@@ -1,0 +1,1 @@
+export{S as settings}from"./sim-ui-CcQmajso.js";
