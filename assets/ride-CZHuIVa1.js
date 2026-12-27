@@ -1,0 +1,1 @@
+export{ln as ride}from"./actors-people-Cax8lHES.js";

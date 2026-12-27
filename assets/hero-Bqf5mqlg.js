@@ -1,0 +1,1 @@
+export{Xn as createHero}from"./actors-people-Cax8lHES.js";

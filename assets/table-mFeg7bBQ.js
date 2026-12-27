@@ -1,0 +1,1 @@
+export{fn as rowOf}from"./core-render-CiikJimF.js";
