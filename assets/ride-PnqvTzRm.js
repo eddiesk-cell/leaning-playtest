@@ -1,1 +1,0 @@
-export{dn as ride}from"./actors-people-CIxRCe4m.js";

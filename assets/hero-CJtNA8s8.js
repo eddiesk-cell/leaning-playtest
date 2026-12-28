@@ -1,1 +1,0 @@
-export{Qn as createHero}from"./actors-people-CIxRCe4m.js";

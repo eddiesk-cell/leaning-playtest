@@ -33,8 +33,8 @@ assets/bassett-B1OGK5Cd.mp3
 assets/bassett-Bbs-Sk8L.js
 assets/bassett-S7n7tHyh.js
 assets/body.worker-BV0GQKHr.js
+assets/boot--fVjjW1w.js
 assets/boot-BSAhE0Hc.css
-assets/boot-ChgDjRGN.js
 assets/brush-BCbNyWw2.js
 assets/brush-DMsBXFXh.js
 assets/codex-B54okxdk.js
@@ -96,7 +96,7 @@ assets/hands-BcKfytSN.js
 assets/hero-C1mlRAT0.js
 assets/home-BgLWdbiF.js
 assets/home-DnX5bxle.js
-assets/index-D-SPwY68.js
+assets/index-B-L8tQmb.js
 assets/ingleside-BCPXBs08.js
 assets/ingleside-CIe7q2mB.js
 assets/ingleside-CLd5_p07.js
@@ -138,7 +138,7 @@ assets/page-BHqDKFwd.js
 assets/paint-Be6TFsOq.js
 assets/paint-yu1k70lz.js
 assets/painted-u9dEYZJm.js
-assets/pasts-C6PPElfs.js
+assets/pasts-DjqschSO.js
 assets/paths-2a4N0sR3.js
 assets/people-DLKK7kkN.js
 assets/pick-upx0UdIS.js

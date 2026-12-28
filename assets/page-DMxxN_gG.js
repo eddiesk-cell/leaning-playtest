@@ -1,1 +1,0 @@
-export{ft as memoriesPage}from"./sim-ui-CqwhA6nO.js";
