@@ -1,0 +1,1 @@
+export{br as SPELLS,xr as pieceOf,Sr as spellOf,Cr as spells}from"./world-town-EwNbW2nR.js";
