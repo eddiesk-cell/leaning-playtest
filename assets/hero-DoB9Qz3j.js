@@ -1,1 +1,0 @@
-export{En as createHero}from"./actors-people-CXWPDCVz.js";

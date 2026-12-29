@@ -1,1 +1,0 @@
-export{qt as ride}from"./actors-people-CXWPDCVz.js";
