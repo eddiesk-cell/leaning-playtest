@@ -1,0 +1,1 @@
+export{Mt as memoriesPage}from"./sim-ui-CENcAW5G.js";

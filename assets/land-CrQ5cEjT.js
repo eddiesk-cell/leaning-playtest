@@ -1,1 +1,0 @@
-import{i as e}from"./data-bible-B5PI0fps.js";var t=[3638,-2040],n={ashore:[60,-25],hullabaloo:[-10,25],castoff:[-50,55],leanto:[0,5],stayput:[85,8]};function r(r){if(r===`muster`)return t;let[i,a]=e.towns.find(e=>e.id===r).at,[o,s]=n[r]??[0,0];return[i+o,a+s]}export{r as t};
