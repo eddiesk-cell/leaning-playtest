@@ -1,1 +1,0 @@
-export{C as settings}from"./sim-ui-DmKg-UCD.js";

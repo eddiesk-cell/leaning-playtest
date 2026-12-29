@@ -1,0 +1,1 @@
+var e=[3960,2280];export{e as t};
