@@ -1,0 +1,1 @@
+export{C as settings}from"./sim-ui-DI0iPEbd.js";

@@ -1,1 +1,0 @@
-export{_ as createCompanions}from"./actors-people-xsHrsRLe.js";

@@ -1,0 +1,1 @@
+import{Ft as e,Lt as t,Xt as n}from"./world-town-CMo_ssY-.js";import{Bt as r,Vt as i,t as a}from"./actors-people-C2HyHtEN.js";export{n as NATIONS,a as createPeople,e as crowdOf,r as fromBible,i as living,t as whoIs};
