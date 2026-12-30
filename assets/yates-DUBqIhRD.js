@@ -1,0 +1,1 @@
+var e={book:[0,12840,2.57,`11revcu`],hum:[12840,31800,3.79,`c6i7tm`],second:[31800,45240,2.69,`19zd0zl`],pie:[45240,50760,1.1,`n67xvd`],border:[50760,63840,2.62,`3jxuaz`],finish:[63840,81120,3.46,`1nhf88x`],stove:[81120,87e3,1.18,`p275qr`],lucky:[87e3,100680,2.74,`qehbve`],inside:[100680,120240,3.91,`10y4fos`]};export{e as default};

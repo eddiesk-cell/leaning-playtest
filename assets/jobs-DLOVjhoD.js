@@ -1,1 +1,0 @@
-export{L as makeNet}from"./core-render-B6uas8pM.js";
