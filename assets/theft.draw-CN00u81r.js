@@ -1,0 +1,1 @@
+export{rt as createHouse,it as createMoustaches}from"./sim-ui-Bl4MaBnu.js";
