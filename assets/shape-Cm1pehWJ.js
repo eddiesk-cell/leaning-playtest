@@ -1,1 +1,0 @@
-export{t as createShape,n as far}from"./shape-Dkt32sDQ.js";

@@ -1,1 +1,0 @@
-export{Pr as SPELLS,Fr as pieceOf,Ir as spellOf,Lr as spells}from"./world-town-Dp_apcGX.js";

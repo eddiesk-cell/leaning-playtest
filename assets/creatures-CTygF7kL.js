@@ -1,1 +1,0 @@
-export{sn as createCreatures,cn as createWilds}from"./actors-people-BRWlpoIP.js";

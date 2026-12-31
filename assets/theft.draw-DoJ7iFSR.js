@@ -1,1 +1,0 @@
-export{rt as createHouse,it as createMoustaches}from"./sim-ui-DafrnvPT.js";

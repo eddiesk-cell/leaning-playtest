@@ -1,0 +1,1 @@
+export{tn as ride}from"./actors-people-BA85gycV.js";
