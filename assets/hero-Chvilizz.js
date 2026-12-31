@@ -1,0 +1,1 @@
+export{Ln as createHero}from"./actors-people-BMXmWG-m.js";

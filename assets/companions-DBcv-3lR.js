@@ -1,0 +1,1 @@
+export{b as createCompanions}from"./actors-people-BMXmWG-m.js";
