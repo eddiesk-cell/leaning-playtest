@@ -1,0 +1,1 @@
+export{sn as createCreatures,cn as createWilds}from"./actors-people-Q56-Eibc.js";

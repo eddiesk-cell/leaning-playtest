@@ -1,1 +1,0 @@
-export{tn as ride}from"./actors-people-DUBFMznk.js";
