@@ -1,1 +1,0 @@
-export{In as createHero}from"./actors-people-Q56-Eibc.js";

@@ -1,1 +1,0 @@
-export{C as settings}from"./sim-ui-D6Bdnaf2.js";
