@@ -7,7 +7,8 @@
 <style>html,body{-webkit-tap-highlight-color:transparent;background:#2a1d38;height:100%;margin:0;overflow:hidden}canvas{display:block}#front{background:linear-gradient(#262457,#464682 55%,#6f6fa0 70%,#1c1629 76%);position:fixed;inset:0}#front img{object-fit:cover;object-position:min(0px,50vw - 110vh,100vw - 191vh) 50%;width:100%;height:100%;position:absolute}@media (max-aspect-ratio:1){#front img{object-position:50% 50%}}</style>
   <script type="module">
 // In Safari's engine (every browser on iPhone and iPad) the game can lock up the graphics card while it loads (WebKit bug 321876), so it does not start there until that is mended.
-if (navigator.vendor.startsWith('Apple')) document.body.innerHTML = '<p style="color:#fff3dd;font:22px/1.5 Georgia,serif;padding:15vh 10vw">Please open this page in Google Chrome on a computer. It does not run in Safari, on an iPhone or on an iPad yet.</p>';
+// The owner's own try-out on a tablet: `?ipad`, and only where a finger is the pointer, so a Mac stays shut out.
+if (navigator.vendor.startsWith('Apple') && !(navigator.maxTouchPoints > 1 && /[?&]ipad/.test(location.search))) document.body.innerHTML = '<p style="color:#fff3dd;font:22px/1.5 Georgia,serif;padding:15vh 10vw">Please open this page in Google Chrome on a computer. It does not run in Safari, on an iPhone or on an iPad yet.</p>';
 else import('./assets/index-DQWaY8Ty.js');
 </script>
   <link rel="modulepreload" crossorigin href="./assets/front-DgFhhDym.js">
