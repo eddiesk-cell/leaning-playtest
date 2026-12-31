@@ -81,8 +81,8 @@ assets/bassett-B1OGK5Cd.mp3
 assets/bassett-Bbs-Sk8L.js
 assets/bassett-DMGG-gfj.js
 assets/body.worker-DHIWvYCU.js
-assets/boot-BAmBLBTs.js
 assets/boot-BSAhE0Hc.css
+assets/boot-FNPRzUmN.js
 assets/brush-CLkgTsC9.js
 assets/brush-no7v_iwg.js
 assets/codex-6HVgzk-q.js
@@ -97,7 +97,7 @@ assets/dark-tall-eJgSIoUA.mp4
 assets/dark-wide-CkSXlWDj.mp4
 assets/dark-wide-qFyvUWhU.webp
 assets/data-bible-Vl1uA1t8.js
-assets/data-quests-eaNhahJv.js
+assets/data-quests-DLNBGKH6.js
 assets/data-shared-CJLp0p4l.js
 assets/data-story-B98_KgRK.js
 assets/day-tall-Biz37xAp.mp4
@@ -143,7 +143,7 @@ assets/glass.kinds-CMVXgHLM.js
 assets/grow-D6i6FpYC.js
 assets/grow.worker-Dj27MzyD.js
 assets/guide-CIcH0yvU.css
-assets/guide-CdVXpqiZ.js
+assets/guide-Qiy0IdT-.js
 assets/hands-CTtRQc0s.js
 assets/hands-DFcax0Vx.js
 assets/hemlock-CShikBcW.js
@@ -155,7 +155,7 @@ assets/hole.beast-CSaEQ79X.js
 assets/hole.draw-DVwTZx5k.js
 assets/home-BedyktOU.js
 assets/home-CnO9KNJN.js
-assets/index-BXHEA_cv.js
+assets/index-CoCQemRn.js
 assets/ingleside-B3iTIhSV.js
 assets/ingleside-CJcwB-Wn.js
 assets/ingleside-CYowxPtt.js
