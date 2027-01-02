@@ -1,0 +1,1 @@
+export{cn as createCreatures,ln as createWilds}from"./actors-people-CY_cP_aV.js";

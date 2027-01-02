@@ -1,1 +1,0 @@
-export{cn as createCreatures,ln as createWilds}from"./actors-people-CXRZLtce.js";

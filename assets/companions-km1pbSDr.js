@@ -1,0 +1,1 @@
+export{b as createCompanions}from"./actors-people-CY_cP_aV.js";
